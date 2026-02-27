@@ -1,4 +1,4 @@
-package riplicuprety.com.np
+t commipackage riplicuprety.com.np
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
